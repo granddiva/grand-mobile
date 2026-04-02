@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kalkulator Bangun Datar &amp; Ruang"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- SEGITIGA -->
+    <TextView
+        android:id="@+id/tvSegitiga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Luas Segitiga"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvJudul"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <EditText
+        android:id="@+id/edtAlas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Alas"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/tvSegitiga"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <EditText
+        android:id="@+id/edtTinggi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tinggi"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/edtAlas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btnSegitiga"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hitung Segitiga"
+        app:layout_constraintTop_toBottomOf="@id/edtTinggi"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- BALOK -->
+    <TextView
+        android:id="@+id/tvBalok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Volume Balok"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/btnSegitiga"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="20dp"/>
+
+    <EditText
+        android:id="@+id/edtPanjang"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Panjang"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/tvBalok"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <EditText
+        android:id="@+id/edtLebar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Lebar"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/edtPanjang"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <EditText
+        android:id="@+id/edtTinggiBalok"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tinggi"
+        android:inputType="numberDecimal"
+        app:layout_constraintTop_toBottomOf="@id/edtLebar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/btnBalok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hitung Balok"
+        app:layout_constraintTop_toBottomOf="@id/edtTinggiBalok"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- HASIL -->
+    <TextView
+        android:id="@+id/tvHasil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hasil akan tampil di sini"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/btnBalok"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="20dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

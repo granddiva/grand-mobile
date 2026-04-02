@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnHitungSegitiga" type="id" />
+    <item name="etAlas" type="id" />
+    <item name="etTinggi" type="id" />
+    <item name="tvHasilSegitiga" type="id" />
+    <item name="etSisi" type="id" />
+    <item name="btnHitungKubus" type="id" />
+    <item name="tvHasilKubus" type="id" />
+    <item name="tvSegitiga" type="id" />
+    <item name="edtAlas" type="id" />
+    <item name="edtTinggi" type="id" />
+    <item name="btnSegitiga" type="id" />
+    <item name="tvBalok" type="id" />
+    <item name="edtPanjang" type="id" />
+    <item name="edtLebar" type="id" />
+    <item name="edtTinggiBalok" type="id" />
+    <item name="btnBalok" type="id" />
+    <item name="tvHasil" type="id" />
+</resources>
